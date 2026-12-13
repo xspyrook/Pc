@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">محاكي الحاسوب</string>
+    <string name="vm_service_channel_name">محرك الآلة الافتراضية</string>
+    <string name="vm_service_channel_desc">يحافظ على تشغيل الآلات الافتراضية وجلسات VNC و QMP في الخلفية.</string>
+    <string name="vm_service_running_title">محاكي الحاسوب قيد التشغيل</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PC Emulator",
+  "description": "Professional Android virtualization and desktop computer emulator with QEMU, Linux ARM64/x86_64 execution, VM management, desktop windowing, terminal, and developer workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
